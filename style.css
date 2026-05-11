@@ -1,0 +1,11 @@
+body {
+    background-color: rgb(238, 255, 0);
+}
+button {
+ background-color: aqua;
+ padding: 10px;
+border-radius: 25px;
+}
+h1 {
+    text-align: center;
+}
